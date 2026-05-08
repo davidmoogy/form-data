@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+.full-container {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  padding: 64px 120px;
+  background: linear-gradient(rgba(255, 121, 121, 0.95), rgba(255, 121, 121, 0.95));
+  font-family: 'Poppins', sans-serif;
+}
+
+.text-card {
+  max-width: 525px;
+}
+
+.title {
+  color: #fff;
+  font-weight: 700;
+  font-size: 52px;
+  line-height: 1.1;
+}
+
+.subtitle {
+  margin-top: 18px;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.card-container-full {
+  width: 100%;
+  max-width: 540px;
+}
+
+.banner-container {
+  background-color: #5e54a4;
+  border-radius: 10px;
+  box-shadow: 0 10px 0 rgba(0, 0, 0, 0.12);
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 16px;
+}
+
+.banner-container > p {
+  color: #fff;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.7;
+  letter-spacing: 0.2px;
+  text-align: center;
+}
+
+.banner-container strong {
+  font-weight: 700;
+}
+
+.card-content {
+  margin-top: 24px;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 10px 0 rgba(0, 0, 0, 0.12);
+  padding: 40px;
+}
+
+.form-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-card input {
+  width: 100%;
+  height: 56px;
+  border: 1px solid #dedede;
+  border-radius: 6px;
+  padding: 0 20px;
+  color: #3d3b48;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  outline: none;
+}
+
+.form-card input::placeholder {
+  color: rgba(61, 59, 72, 0.75);
+  font-weight: 600;
+}
+
+.form-card input:focus {
+  border-color: #5e54a4;
+}
+
+.form-card input.input-error {
+  border-color: #ff7979;
+  color: #ff7979;
+}
+
+.form-card input.input-error::placeholder {
+  color: #ff7979;
+}
+
+.form-card input.input-error:focus {
+  border-color: #ff7979;
+}
+
+.form-card button {
+  width: 100%;
+  height: 56px;
+  border: 0;
+  border-radius: 6px;
+  background: #38cc8b;
+  color: #fff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.12);
+}
+
+.form-card button:hover {
+  background: #48d599;
+}
+
+.terms-text {
+  margin-top: 16px;
+  color: #b9b6d3;
+  text-align: center;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.terms-text a {
+  color: #ff7979;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@media (max-width: 1000px) {
+  .full-container {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 60px 24px;
+  }
+
+  .text-card {
+    text-align: center;
+    margin: 0 auto;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+
+  .card-container-full {
+    margin: 0 auto;
+  }
+
+  .card-content {
+    padding: 24px;
+  }
+}
